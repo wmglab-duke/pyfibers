@@ -9,6 +9,10 @@ Journal articles
 
 - Marshall DP, Upadhye AR, Buyukcelik ON, Shoffstall AJ, Grill WM, Pelot NA (2026) *Computational modeling of human vagus nerve stimulation with three-dimensional fascicular morphology.* APL Bioeng 10(1): 016112. https://doi.org/10.1063/5.0308450
 
+- Marshall DP, Pelot NA, Grill WM (2026) *Computational modeling of selective sacral neuromodulation.* Neuromodulation. https://doi.org/10.1016/j.neurom.2026.11.010
+
+- Zhang J, Shen R, Pelot NA, Grill WM (2026) *Computational modeling of implantable tibial nerve stimulation: electrode-to-nerve distance is the primary driver of nerve activation across devices.* Neuromodulation. https://doi.org/10.1016/j.neurom.2026.11.011
+
 - Lung D, Jia Y, Moro A, Fachino M, Haberbusch M (2026) *golgi: open-source software for automated nerve model generation and recruitment simulation.* SoftwareX 36: 103094. https://doi.org/10.1016/j.softx.2026.103094
 
 - Lung D, Jia Y, Blumer R, Reissig LFF, Zopf LM, Heimel P, Kraus C, Moro A, Fachino M, Haberbusch M (2026) *golgi: an open-source graphical platform for image-to-recruitment modeling of peripheral nerve stimulation.* J Neural Eng. https://doi.org/10.1088/1741-2552/aeba17
