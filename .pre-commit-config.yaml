@@ -100,7 +100,7 @@ repos:
     args: [--in-place, --config, ./pyproject.toml]
 
 - repo: https://github.com/adamchainz/blacken-docs
-  rev: 1.20.0
+  rev: 1.21.0
   hooks:
   - id: blacken-docs                # Formats Python code blocks in markdown files
     additional_dependencies:
