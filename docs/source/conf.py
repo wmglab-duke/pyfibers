@@ -173,7 +173,12 @@ linkcheck_allowed_redirects = {r".*": r".*"}
 # Unreachable to bots, anti-bot interstitials, or DOIs that consistently 403 in CI.
 linkcheck_ignore = [
     r'^https://validate\.perfdrive\.com/.*',
-    r'^https://doi\.org/10\.1088/1741-2552/aa6a5f$',
+    # IOP Publishing (Journal of Neural Engineering) returns 403 to automated checkers.
+    r'^https://doi\.org/10\.1088/1741-2552/',
+    r'^https://iopscience\.iop\.org/',
+    # bioRxiv returns 403 to automated checkers.
+    r'^https://doi\.org/10\.64898/',
+    r'^https://(www\.)?biorxiv\.org/',
     r'^https://doi\.org/10\.1162/neco\.1997\.9\.6\.1179$',
     # Journal of Neurophysiology / APS: resolver and journal site often 403 for automated checks.
     r'^https://doi\.org/10\.1152/jn\.',
