@@ -1,5 +1,8 @@
 Publications using PyFibers
 ===============================
+
+This page lists publications that used PyFibers in their research, not all citing papers, which can be viewed on `Dimensions <https://badge.dimensions.ai/details/doi/10.1371/journal.pcbi.1013764>`_.
+
 If you use PyFibers in your research, please consider adding your publication to this list by opening a pull request on GitHub.
 
 Journal articles
