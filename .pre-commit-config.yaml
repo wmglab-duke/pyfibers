@@ -65,7 +65,7 @@ repos:
   - id: flynt                      # Formats Python f-strings
 
 - repo: https://github.com/kynan/nbstripout
-  rev: 0.9.1
+  rev: 0.9.2
   hooks:
   - id: nbstripout                  # Strips outputs from Jupyter notebooks
     args: [--extra-keys=metadata.kernelspec]
@@ -130,7 +130,7 @@ repos:
   hooks:
   - id: yesqa                       # Removes unused noqa comments
     additional_dependencies:
-    - flake8==7.4.1
+    - flake8==7.5.0
     - flake8-eradicate
     - flake8-bugbear
     - flake8-simplify
@@ -154,7 +154,7 @@ repos:
 
   ### Linting Hooks
 - repo: https://github.com/pycqa/flake8
-  rev: 7.4.1
+  rev: 7.5.0
   hooks:
   - id: flake8                      # Comprehensive Python linting
     additional_dependencies:
@@ -180,7 +180,7 @@ repos:
     - Flake8-pyproject
 
 - repo: https://github.com/nbQA-dev/nbQA
-  rev: 1.9.1
+  rev: 1.10.0
   hooks:
   - id: nbqa-flake8                 # Runs flake8 on Jupyter notebooks
     args: ['--extend-ignore=E402,D100']
@@ -214,13 +214,13 @@ repos:
   - id: rst-inline-touching-normal     # Checks for inline code touching normal text in reStructuredText
 
 - repo: https://github.com/igorshubovych/markdownlint-cli
-  rev: v0.49.1
+  rev: v0.50.1
   hooks:
   - id: markdownlint-fix            # Lints and fixes markdown files
     args: [--disable, 'md013,md034,md033,md036']
 
 - repo: https://github.com/rstcheck/rstcheck
-  rev: v6.3.0
+  rev: v6.3.1
   hooks:
   - id: rstcheck                    # Checks reStructuredText files
     additional_dependencies:
@@ -228,12 +228,12 @@ repos:
     - rstcheck[toml]
 
 - repo: https://github.com/python-jsonschema/check-jsonschema
-  rev: 0.38.2
+  rev: 0.39.0
   hooks:
   - id: check-gitlab-ci             # Validates GitLab CI configuration
     args: [--disable-formats, regex]
   - id: check-github-workflows      # Validates GitHub Actions workflows
-  - id: check-citation-file-format  # Validates CITATION.cff
+  - id: check-citation-file-format     # Validates CITATION.cff
   - id: check-dependabot            # Validates Dependabot config
   - id: check-readthedocs           # Checks ReadTheDocs configuration
   - id: check-jsonschema
@@ -251,7 +251,7 @@ repos:
   - id: actionlint                  # Lints .github/workflows
 
 - repo: https://github.com/pre-commit/mirrors-mypy
-  rev: v2.4.0
+  rev: v2.4.1
   hooks:
   - id: mypy                        # Runs mypy type checking
     exclude: ^((?!src).)*$
@@ -264,7 +264,7 @@ repos:
     - tomli
 
 - repo: https://github.com/commitizen-tools/commitizen
-  rev: v4.19.2
+  rev: v4.20.1
   hooks:
   - id: commitizen                  # Checks commit messages
     stages: [commit-msg]
