@@ -2,6 +2,80 @@
 
 <!-- version list -->
 
+## v0.13.0 (2026-10-23)
+
+### Features
+
+- Store ScaledStim waveforms as interpolants
+  ([#95](https://github.com/wmglab-duke/pyfibers/pull/95),
+  [`3b2fb61`](https://github.com/wmglab-duke/pyfibers/commit/3b2fb6133c50edb0cff429f9dc628fc0bc02f195))
+
+### Breaking Changes
+
+- ScaledStim.waveform getter returns callables (interpolants) instead of sampled arrays. Deprecated
+  array inputs are converted to interpolants; pad/truncate apply to array inputs only. test: cover
+  deprecated array waveform interpolants
+
+
+## v0.12.0 (2026-10-23)
+
+### Bug Fixes
+
+- Enable exit func for thresh_num_aps > 1 ([#94](https://github.com/wmglab-duke/pyfibers/pull/94),
+  [`06b2506`](https://github.com/wmglab-duke/pyfibers/commit/06b25069f38d8e4a094d25232c98101110dfc3ff))
+
+### Documentation
+
+- Fix 3D arc-length example and clarify resample/threshold messages
+  ([#91](https://github.com/wmglab-duke/pyfibers/pull/91),
+  [`f8fa27b`](https://github.com/wmglab-duke/pyfibers/commit/f8fa27b74163596c82fd440b1cd4a6f4f3e9e235))
+
+- Update citations badge to dimensions ([#90](https://github.com/wmglab-duke/pyfibers/pull/90),
+  [`7e59596`](https://github.com/wmglab-duke/pyfibers/commit/7e595964bd569ffdcae01a85b2d139a707a47bba))
+
+- Update golgi entry in pubs_using to SoftwareX version
+  ([#83](https://github.com/wmglab-duke/pyfibers/pull/83),
+  [`1391f83`](https://github.com/wmglab-duke/pyfibers/commit/1391f83976eb972617a13aedf4a6cab89c157480))
+
+### Features
+
+- Add Fiber method for second difference of Ve at nodes
+  ([#93](https://github.com/wmglab-duke/pyfibers/pull/93),
+  [`5cbc2b2`](https://github.com/wmglab-duke/pyfibers/commit/5cbc2b2da46e4714c708209c5e34fbb11dc118af))
+
+
+## v0.11.0 (2026-10-12)
+
+### Documentation
+
+- Index fiber.potentials[0] in examples and tutorials
+  ([#82](https://github.com/wmglab-duke/pyfibers/pull/82),
+  [`d86fee6`](https://github.com/wmglab-duke/pyfibers/commit/d86fee625a248f814e7fffbcc140c0a49745acc6))
+
+### Features
+
+- Convert fiber.potentials to a property ([#82](https://github.com/wmglab-duke/pyfibers/pull/82),
+  [`d86fee6`](https://github.com/wmglab-duke/pyfibers/commit/d86fee625a248f814e7fffbcc140c0a49745acc6))
+
+- Store fiber.potentials as always-2D property
+  ([#82](https://github.com/wmglab-duke/pyfibers/pull/82),
+  [`d86fee6`](https://github.com/wmglab-duke/pyfibers/commit/d86fee625a248f814e7fffbcc140c0a49745acc6))
+
+
+## v0.10.6 (2026-10-09)
+
+### Bug Fixes
+
+- Reset _exit_t after find_threshold ([#81](https://github.com/wmglab-duke/pyfibers/pull/81),
+  [`d5338d5`](https://github.com/wmglab-duke/pyfibers/commit/d5338d5a2b71dbdfcf081e972c8821e680237fb6))
+
+### Documentation
+
+- Add Jantz et al. 2026 Neuromodulation abstract to pubs_using
+  ([#80](https://github.com/wmglab-duke/pyfibers/pull/80),
+  [`bdc73e7`](https://github.com/wmglab-duke/pyfibers/commit/bdc73e76df17d09f6205c74adb53af860e56ef1c))
+
+
 ## v0.10.5 (2026-10-07)
 
 ### Bug Fixes

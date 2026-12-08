@@ -56,7 +56,7 @@ class TestResamplePotentials:
         original_potentials = test_fiber.potentials.copy()
         test_fiber.resample_potentials(potentials, coords, inplace=True)
         assert not np.array_equal(test_fiber.potentials, original_potentials)
-        np.testing.assert_array_equal(test_fiber.potentials, resampled)
+        np.testing.assert_array_equal(test_fiber.potentials, resampled[np.newaxis, :])
 
     def test_centering(self, test_fiber, test_potentials):
         """Test centered vs non-centered resampling."""
@@ -160,6 +160,10 @@ class TestResamplePotentials:
 
         with pytest.raises(ValueError, match="1D array"):
             test_fiber.resample_potentials(np.array([1, 2, 3, 4]), np.array([[0, 1], [2, 3]]))  # 2D coordinates
+
+        # (x, y, z) coordinates should point users to arc lengths / resample_potentials_3d
+        with pytest.raises(ValueError, match="arc lengths first.*resample_potentials_3d"):
+            test_fiber.resample_potentials(np.array([1, 2, 3]), np.zeros((3, 3)))
 
         # Test mismatched lengths
         with pytest.raises(ValueError, match="same length"):
