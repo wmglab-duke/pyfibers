@@ -29,6 +29,8 @@ Conference papers
 
 - Jantz MK, Grill WM, Hamer EL (2026) *Mechanisms of kilohertz-frequency nerve conduction block vary by frequency.* Neuromodulation 29(7): e38. https://doi.org/10.1016/j.neurom.2026.06.062
 
+- Seas A, McIntyre CC (2026) *Nonlinear axonal dynamics emerge during bilateral interleaved stimulation of forceps minor.* Stereotact Funct Neurosurg 104(Suppl 1). https://doi.org/10.1159/sfn/aeuag019.368
+
 Preprints
 ---------
 

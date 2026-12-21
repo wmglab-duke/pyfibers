@@ -179,6 +179,9 @@ linkcheck_ignore = [
     # bioRxiv returns 403 to automated checkers.
     r'^https://doi\.org/10\.64898/',
     r'^https://(www\.)?biorxiv\.org/',
+    # Karger (including SFN supplement DOIs) returns 403 to automated checkers.
+    r'^https://doi\.org/10\.1159/',
+    r'^https://(www\.)?karger\.com/',
     r'^https://doi\.org/10\.1162/neco\.1997\.9\.6\.1179$',
     # Journal of Neurophysiology / APS: resolver and journal site often 403 for automated checks.
     r'^https://doi\.org/10\.1152/jn\.',
